@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="256" viewBox="0 0 1280 256" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">See. Understand. Act.</title>
+  <desc id="desc">A spatial intelligence resource atlas. An isometric map connects perception, reconstruction and embodied action.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1827"/>
+      <stop offset="1" stop-color="#132C38"/>
+    </linearGradient>
+    <linearGradient id="route" x1="756" y1="187" x2="1184" y2="85" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64E5C0"/>
+      <stop offset="1" stop-color="#80BFFF"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#91B7C6" opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="256" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="256" fill="url(#background)"/>
+    <rect x="658" width="622" height="256" fill="url(#dots)"/>
+    <path d="M696 218 994 46 1292 218M748 248 1046 76 1344 248M800 278 1098 106M644 188 942 16 1240 188M698 94 996 266M750 64 1048 236M802 34 1100 206M854 4 1152 176" stroke="#426273" stroke-opacity=".28"/>
+    <path d="m779 178 84-49 84 49-84 49z" fill="#64E5C0" fill-opacity=".035" stroke="#426D78"/>
+    <path d="m984 119 84-49 84 49-84 49z" fill="#80BFFF" fill-opacity=".035" stroke="#426D78"/>
+    <path d="m756 192 62-36 83 48 81-47 69 40 133-77" stroke="#152B36" stroke-width="12" stroke-linejoin="round"/>
+    <path d="m756 192 62-36 83 48 81-47 69 40 133-77" stroke="url(#route)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#66D8BC" stroke-width="1.5" stroke-linejoin="round">
+      <path d="m819 91 44-25 44 25-44 26z" fill="#183D42"/>
+      <path d="m819 91 44 26v56l-44-26z" fill="#123239"/>
+      <path d="m863 117 44-26v56l-44 26z" fill="#1B4649"/>
+      <path d="m841 79 44 25m-55 9 44 26m-44-9 44 26m11-52v56" opacity=".35"/>
+    </g>
+    <g stroke="#80BFFF" stroke-width="1.5" stroke-linejoin="round">
+      <path d="m1034 72 34-20 35 20-35 20z" fill="#203E54"/>
+      <path d="m1034 72 34 20v43l-34-20z" fill="#193247"/>
+      <path d="m1068 92 35-20v43l-35 20z" fill="#23475C"/>
+    </g>
+    <g stroke="#648696" stroke-dasharray="4 5">
+      <path d="M949 98v68m-34-49 68-39m-68 0 68 39"/>
+      <path d="M1158 186v-45m-25 14 50 29m-50 0 50-29"/>
+    </g>
+    <g fill="#8EEBD0" stroke="#173D40" stroke-width="5">
+      <circle cx="756" cy="192" r="5"/>
+      <circle cx="901" cy="204" r="5"/>
+      <circle cx="982" cy="157" r="5"/>
+    </g>
+    <circle cx="1184" cy="120" r="11" stroke="#80BFFF" stroke-opacity=".35"/>
+    <circle cx="1184" cy="120" r="4" fill="#A5D3FF"/>
+    <path d="M1191 38h35v35M1226 202v18h-35" stroke="#587C8C"/>
+    <rect x="48" y="44" width="5" height="15" rx="2.5" fill="#64E5C0"/>
+    <text x="66" y="56" fill="#8FBCBF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2.5">SPATIAL INTELLIGENCE / RESOURCE ATLAS</text>
+    <text x="46" y="125" fill="#F0F6FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="49" letter-spacing="-1.8">See. Understand. Act.</text>
+    <text x="48" y="161" fill="#A2B6C5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18">A curated index for the world in 3D.</text>
+    <path d="M48 192h32" stroke="#64E5C0" stroke-width="2"/>
+    <text x="93" y="197" fill="#7E9DAF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.8">COLLECTIONS / PAPERS / CODE / TOOLS</text>
+  </g>
+</svg>
